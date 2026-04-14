@@ -150,20 +150,60 @@ section{position:relative;z-index:1;padding:4.5rem 3rem;max-width:1200px;margin:
 .wire-pin{font-family:var(--mono);font-size:.7rem;padding:2px 7px;border-radius:4px;font-weight:600}
 .wire-arrow{color:var(--dim);font-size:.75rem}
 
-/* QA */
-.qa-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.qa-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.3rem;transition:border-color .2s}
-.qa-card:hover{border-color:var(--accent)}
-.qa-q{font-family:var(--display);font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:.5rem;display:flex;gap:.5rem;align-items:flex-start}
-.qa-num{font-family:var(--mono);font-size:.65rem;color:var(--accent);background:var(--al);padding:2px 6px;border-radius:4px;white-space:nowrap;margin-top:2px;font-weight:600}
-.qa-a{font-size:.8rem;color:var(--muted);line-height:1.6}
 
 /* FOOTER */
-footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:2.5rem 3rem;display:flex;align-items:center;justify-content:space-between;background:var(--card);flex-wrap:wrap;gap:1rem}
-.footer-logo{font-family:var(--mono);font-size:.95rem;color:var(--accent);letter-spacing:2px}
-.footer-info{text-align:center;font-size:.8rem;color:var(--muted)}
-.footer-info b{color:var(--text)}
-.footer-badge{font-family:var(--mono);font-size:.62rem;color:var(--green);background:var(--gl);border:1px solid #a7f3d0;padding:5px 12px;border-radius:20px}
+footer{
+  position:relative;
+  z-index:1;
+  border-top:1px solid var(--border);
+  padding:2rem;
+  display:flex;
+  flex-direction:column;      /* center layout */
+  align-items:center;
+  justify-content:center;
+  background:var(--card);
+  gap:10px;
+  text-align:center;
+}
+
+.footer-logo{
+  font-family:var(--mono);
+  font-size:.95rem;
+  color:var(--accent);
+  letter-spacing:2px;
+}
+
+.footer-info{
+  text-align:center;
+  font-size:.85rem;
+  color:var(--muted);
+  line-height:1.6;
+}
+
+.footer-info b{
+  color:var(--text);
+}
+
+/* LINKS STYLE */
+.footer-info a{
+  color:var(--accent);
+  text-decoration:none;
+  margin:0 4px;
+}
+
+.footer-info a:hover{
+  text-decoration:underline;
+}
+
+.footer-badge{
+  font-family:var(--mono);
+  font-size:.65rem;
+  color:var(--green);
+  background:var(--gl);
+  border:1px solid #a7f3d0;
+  padding:5px 12px;
+  border-radius:20px;
+}
 
 /* ANIMATIONS */
 .fade-up{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
@@ -207,7 +247,6 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:2.
     <li><a href="#circuit">Circuit</a></li>
     <li><a href="#dashboard">Dashboard</a></li>
     <li><a href="#journey">Journey</a></li>
-    <li><a href="#qa">Q&amp;A</a></li>
   </ul>
   <div class="nav-badge"><div class="pulse"></div>B.Tech EE Project</div>
 </nav>
@@ -219,7 +258,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:2.
   <p class="hero-desc">A real-time IoT-based home energy monitoring system using ESP32, ACS712 current sensor, and ZMPT101B voltage sensor — with a fully offline WiFi dashboard accessible from any phone.</p>
   <div class="hero-stats">
     <div><div class="stat-num">230<span>V</span></div><div class="stat-lbl">AC Measured</div></div>
-    <div><div class="stat-num">0<span>$</span></div><div class="stat-lbl">Cloud Cost</div></div>
+    <div><div class="stat-num">₹<span>0</span></div><div class="stat-lbl">Cloud Cost</div></div>
     <div><div class="stat-num">1<span>s</span></div><div class="stat-lbl">Update Rate</div></div>
     <div><div class="stat-num">500<span>+</span></div><div class="stat-lbl">Lines of Code</div></div>
   </div>
@@ -476,10 +515,29 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:2.
 <div class="divider"></div>
 
 
-<footer>
-  <div class="footer-logo">SMART<span style="color:var(--dim)">//</span>WATT</div>
-  <div class="footer-info"><b>Shreyash Ghawade</b> &nbsp;|&nbsp; B.Tech Electrical Engineering &nbsp;|&nbsp; <b>SBJIT Nagpur</b> &nbsp;|&nbsp; Batch 2023–2027</div>
-  <div class="footer-badge">IoT Energy Monitor v4</div>
+<footer class="footer">
+
+  <div class="footer-logo">
+    SMART<span>//</span>WATT
+  </div>
+
+  <div class="footer-info">
+    <b>Shreyash Ghawade</b> | 
+    B.Tech Electrical Engineering | 
+    <b>SBJIT Nagpur</b> | 
+    Batch 2023–2027 | 
+
+    <a href="https://github.com/shreyashghawdeee23-cloud" target="_blank">GitHub</a> | 
+    <a href="https://www.linkedin.com/in/shreyash-ghawde-4966p" target="_blank">LinkedIn</a> | 
+   <a href="mailto:ghawadeshreyash@gmail.com?subject=Regarding Smart Watt Project&body=Hello Shreyash, I saw your project...">
+  Email
+</a>
+  </div>
+
+  <div class="footer-badge">
+    IoT Energy Monitor v4
+  </div>
+
 </footer>
 
 <script>
